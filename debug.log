@@ -1,0 +1,123 @@
+Array
+(
+    [product_id] => 1
+    [name] => Premium Glossy Card
+    [price] => 599.00
+    [image] => glossy_card.jpg
+)
+Array
+(
+    [product_id] => 1
+    [name] => Premium Glossy Card
+    [price] => 599.00
+    [image] => glossy_card.jpg
+    [qty] => 1
+)
+Array
+(
+    [product_id] => 1
+    [name] => Premium Glossy Card
+    [price] => 599.00
+    [image] => glossy_card.jpg
+    [qty] => 1
+)
+Array
+(
+    [product_id] => 1
+    [name] => Premium Glossy Card
+    [price] => 599.00
+    [image] => glossy_card.jpg
+)
+Array
+(
+    [product_id] => 11
+    [name] => Holographic Sparkle
+    [price] => 950.00
+    [image] => https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=600
+)
+Array
+(
+    [product_id] => 11
+    [name] => Holographic Sparkle
+    [price] => 950.00
+    [image] => https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=600
+    [qty] => 1
+)
+Array
+(
+    [product_id] => 8
+    [name] => Square Creative Cards
+    [price] => 400.00
+    [image] => https://images.unsplash.com/photo-1557683316-973673baf926?q=80&w=600
+    [qty] => 1
+)
+Array
+(
+    [product_id] => 11
+    [name] => Holographic Sparkle
+    [price] => 950.00
+    [image] => https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=600
+    [qty] => 1
+)
+Array
+(
+    [product_id] => 11
+    [name] => Holographic Sparkle
+    [price] => 950.00
+    [image] => https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=600
+)
+Array
+(
+    [product_id] => 11
+    [name] => Holographic Sparkle
+    [price] => 950.00
+    [image] => https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=600
+)
+Array
+(
+    [product_id] => 11
+    [name] => Holographic Sparkle
+    [price] => 950.00
+    [image] => https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=600
+    [qty] => 1
+)
+Array
+(
+    [product_id] => 11
+    [name] => Holographic Sparkle
+    [price] => 950.00
+    [image] => https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=600
+    [qty] => 1
+)
+Array
+(
+    [product_id] => 11
+    [name] => Holographic Sparkle
+    [price] => 950.00
+    [image] => https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=600
+    [qty] => 1
+)
+Array
+(
+    [product_id] => 11
+    [name] => Holographic Sparkle
+    [price] => 950.00
+    [image] => https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=600
+    [qty] => 1
+)
+Array
+(
+    [product_id] => 11
+    [name] => Holographic Sparkle
+    [price] => 950.00
+    [image] => https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=600
+    [qty] => 1
+)
+Array
+(
+    [product_id] => 11
+    [name] => Holographic Sparkle
+    [price] => 950.00
+    [image] => https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=600
+    [qty] => 1
+)
